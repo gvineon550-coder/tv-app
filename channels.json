@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-20T18:55:03.899723+00:00",
+  "updated": "2026-11-23T12:08:16.622236+00:00",
   "total": 257,
-  "with_url": 140,
-  "no_url": 117,
+  "with_url": 139,
+  "no_url": 118,
   "channels": [
     {
       "id": "546602986e6a424d74d594876ddb3f04",
@@ -54,7 +54,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/1f/ec/1fec36d83dfaabbf819c84a5cb044858.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=5AhO3qYnU1p_PMSlErA8HQ&e=2095200690&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=GaQx_PXdiIqMs8Ltg7XPuw&e=2095435498&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -76,7 +76,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-02-24/92/f4/92f4d552d5bba89a37690873515d4211.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=CxBT_h8KVf7falYY88wJhg&e=2095200692&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=oapnWb6vD4e35_KY9JX1pg&e=2095435500&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -98,7 +98,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-16/28/9e/289eb073bc7ac621aa65f50fd016f5f7.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=EcPARemj0NkrfD5kdkP9bQ&e=2095200694&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=oKIWZH5EBcmY4urzXnj9Lw&e=2095435502&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -131,7 +131,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-08-26/9b/d9/9bd9372e6d0f3a93cc41df3660133ad2.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=6ShQ4MepT5LM-IIp7Casmg&e=2095200697&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=p3-LI-Z5YlQuH4LGbIxJIA&e=2095435504&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -186,7 +186,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/b1/98/b1983851416b1ac8d09cb5f82fd0e0cc.jpeg",
-      "stream_url": "https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=UukHPNVZWAneUSgVc-fEUg&e=2095200701&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=ZnW10abO_Dy36pTnaGba1A&e=2095435509&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -230,7 +230,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-04-09/77/e7/77e7a7d4b4bd430ae5c0af4a3e18d98c.png",
-      "stream_url": "https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=PRs7dwJBjmBl_4rt62IW5w&e=2095200706&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=cyPc6ZDY2oJO2DoqPCLrjw&e=2095435512&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -263,7 +263,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/dd/0e/dd0e078410ed58d778b38164b3ccdc0d.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=MFEnt2Tdx9fGHyDwcb8d3g&e=2095200708&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=MBt3wp9_wWMJpGzcwpKDCQ&e=2095435515&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -274,7 +274,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-27/1f/14/1f14ec373b8c3eeebb7aad3e34d3bb74.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=tA9W0ddECzd9swSRxIHiZw&e=2095200709&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=0igHJegaUuODLFEpJL7TpA&e=2095435515&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -296,7 +296,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/20/3e/203ef161e2de9cabf72fffc5d8621058.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=RZECZbfTulgFSduY0r4TKw&e=2095200711&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=LNPHBb_5QA1yJYDxplEtZQ&e=2095435517&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -307,7 +307,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/54/a8/54a86820effd8d892fed9c140afbda68.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5e5c002f266cbb781058c145b0522b5c/index.m3u8?s=mulEtRmsRQ4t48VYXhmqpA&e=2095200712&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5e5c002f266cbb781058c145b0522b5c/index.m3u8?s=iuxIQgArdkYSHb2FdkaH2w&e=2095435518&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -318,7 +318,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/8a/a3/8aa37c7091556944ca25429e5b3bb7f1.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=ujPvXo_UIEtfNEuU-NC3_Q&e=2095200713&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=VtZ1JVl_dCkWMSRoGRsneg&e=2095435519&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -329,7 +329,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-09-03/a3/3c/a33cd3c9ae10333ee84e6eebd1d5cd8f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=Pk6PjadYDkxa1LfpTS-46A&e=2095200713&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=kj8X6Ou3D9iiNO1KMxIXYQ&e=2095435520&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -340,7 +340,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-06-17/29/a8/29a853fad5f91e88e4a000794a6ece44.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=0cYhs5ov3EnW8YrL6Q5gjg&e=2095200714&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=IXd2vfY1NKxYNOrHoroyag&e=2095435520&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -351,7 +351,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/83/9f/839f369c0150480b218694039537a7d4.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=VlKGqofNw0DvK4jWQvzCvg&e=2095200715&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=wurNzgz2p9gbESETzORbzA&e=2095435521&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -362,7 +362,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/70/01/7001e77699e45cc07a6a8d53cd368f7a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=Wko2a7oHwdDq_k_DFphWaA&e=2095200716&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=UMT5-b9uGUue3NMUA3Q1bw&e=2095435522&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -373,7 +373,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-29/d1/ce/d1ced5bc3e58a1f7d474758bbeba1bee.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=Fh0EBuOzPGAiXdO0JXUHLA&e=2095200716&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=3ulIViK0G5K835awKq_ZiQ&e=2095435523&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -384,7 +384,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/4f/4e/4f4e78cdec3741a959889eea37a254ca.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=Su9As2UkNvUvjCnUWOyy2w&e=2095200717&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=3W4yNGmnKt20cv73Yp0K7w&e=2095435524&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -395,7 +395,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-03-25/18/af/18af22d0274443fc48cf675e128bb2d7.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=Zr6evuwq6uEGiHpPskgDqA&e=2095200718&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=W8mR8pFOHwaIEFJ9qgpGDA&e=2095435525&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -406,7 +406,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c1/67/c16747e3dd0f24a315d3d8fbafeebfaf.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=J97BhIs8muM6rTP1ddhSqA&e=2095200719&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=r09vi3JYl_O6nuBdCMcU3A&e=2095435526&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -417,7 +417,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/1b/9e/1b9e00ecb55da6fdd05392a93ba30a3e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=DE7VpVAHpwp2GHhe72WPwg&e=2095200720&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=8e59SlLmdUTyeXBipwPNOA&e=2095435526&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -439,7 +439,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/6b/39/6b3999e6bb4659af19da9b38e5f28552.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=2vRTQ2-OHzP-Y0DATAVAAQ&e=2095200721&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=_lWx-TISNra_CjE2cm4GvA&e=2095435528&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -461,7 +461,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/8a/63/8a63f9316e1d8cc618e79963d7c93a2f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=bCfJ7XrfR-TgffrIQ1rKEQ&e=2095200723&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=OIOqNKeYaFlrAf6ZWWWLug&e=2095435529&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -472,7 +472,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/f1/9e/f19e2b95269809d07c7e415adb3912a8.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=OC8H--4q1wt4UQ-V7Nrw8g&e=2095200724&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/0115cdc35fb5234242a89de98137dca9/index.m3u8?s=miqePmOciCFyXIsfPxlYNQ&e=2095435530&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -483,7 +483,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/1d/0d/1d0d587513e0f0104713eb64091db824.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=f0doVsgRPaha1XGOyJoQGA&e=2095200724&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=jTiFyWX_eiMHyPhdEo3fOw&e=2095435531&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -494,7 +494,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/f4/39/f439e4e76a407af5820d19edd46867fc.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=3OYeVkUc2hyoAAGSOtCBSg&e=2095200725&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=66t3JrYtymoUdJYszKCPwQ&e=2095435531&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -505,7 +505,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-06-02/f8/a1/f8a1141d58c0fa423eddd588cabc33e3.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=5rpqHYzYaNPeVOAYQAH8TQ&e=2095200726&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=zBXA5oBJh6teZ9JTDNFbBQ&e=2095435532&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -516,7 +516,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/39/09/3909bf8eca27c48ed07beb7b97f7f4d3.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=SsY4LnetPdSYp2qFJk-x2g&e=2095200727&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=6KGG63TdKD3zuTsNDasrtQ&e=2095435533&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -527,7 +527,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/96/5e/965e9455f53866b02c8bcaa9f52c185c.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=VGYrnJ6aQF6evco_D_jOAw&e=2095200727&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=8SySLTlcfDPWIVjVkbLmQg&e=2095435533&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -538,7 +538,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/18/0c/180ca526474da79153642b5e72d2fd7f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=yF1xIyZ9sF5O79UFHX4WaA&e=2095200729&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=77DCR2HRjSEuTX1exT70cQ&e=2095435534&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -549,7 +549,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-13/77/bf/77bf1f28278f478dcbce7ce0b826e4de.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=l4fd0jFxyAZwKhKqEe_b0w&e=2095200729&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=ZBb_lJUxy_2k1Li5sDRC5w&e=2095435535&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -560,7 +560,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-11-02/03/e1/03e1364195361374de0ece7fcb2df0a1.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=nreqwTW7-KoHNWExu3hfoQ&e=2095200730&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=wAs9SB8XjhCS2knXYv7D7A&e=2095435536&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -571,7 +571,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ac/5f/ac5f56a00df9d1b298d310a79d316056.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/13b0320238d7938a2deffb4065068986/index.m3u8?s=XPCBqWRQ7lKO8b2Y7Tyj_g&e=2095200731&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/13b0320238d7938a2deffb4065068986/index.m3u8?s=2JVuvbQEEfOAaj9BI3sTug&e=2095435537&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -582,7 +582,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/32/80/3280c7fd0d89a677a5ff200beadf7737.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=xquAaRQIMHXJ0EYAtTwMgw&e=2095200732&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=3osrRIXsoUq365tKu6rjJQ&e=2095435537&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -593,7 +593,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ea/16/ea160ce3e56ca80dee78accc3d2545d9.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=gHe_lZdQjxixyR-B3c6BUw&e=2095200732&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=5pStxnP8vR4Zat1zA1APSQ&e=2095435538&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -604,7 +604,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/1f/79/1f7921d6d623ef9459152aefef2dd3e7.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/88f6485ee28d56daf13302ac6fe3d931/index.m3u8?s=R53qupO8yAerSNSp5aN-Tw&e=2095200733&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/88f6485ee28d56daf13302ac6fe3d931/index.m3u8?s=Km-8ad4wAoa4gI6N6w8y-A&e=2095435539&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -615,7 +615,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-03-12/42/86/4286ad439a1a86665c14ab3756eeb612.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=NOHoaIbic2QkDNBb86SMrg&e=2095200734&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=55mg8DC1xqk3CB9yV86tHQ&e=2095435539&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -626,7 +626,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/fa/2f/fa2f824cc1998515bcc9ef37c9c808cd.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=4qjOP5TVfIQAfqwxEK-8Qw&e=2095200735&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=JJDh5UOPZiIhUTq2A52Z5w&e=2095435540&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -637,7 +637,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/0b/a2/0ba2449bee7bdf139981139420388744.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f0c302d2736a4066564b9b929b69507c/index.m3u8?s=yW3StySe6iJjpds55OLIJg&e=2095200736&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f0c302d2736a4066564b9b929b69507c/index.m3u8?s=qNVMtA6x7B9IUtQeIf6flg&e=2095435541&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -648,7 +648,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/f4/6b/f46ba07a0ce63afb69a982f219d25622.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=wV7SifKRLWaRLhwLZr4BMg&e=2095200737&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=ZtzublWYW614m8UrF7kdKA&e=2095435542&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -659,7 +659,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/21/4c/214c7027020023629a813bfad51df48e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=m17sUqUXLxTa6I3OblyGew&e=2095200738&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=HS1eTqOsaFyb7so3aZu0Ew&e=2095435543&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -670,7 +670,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-03-10/be/79/be79053ca037a7ce8f55e9416749d305.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=5Zzu9jqayfz1k7OxFt7HRA&e=2095200738&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=iZ6DB39_1Cf-tmkNb70dnA&e=2095435543&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -681,7 +681,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-03-10/c3/1a/c31ab1e1c27e0a8acad1217099e1c400.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=5TsUI3Bwd0fHPag-Pd_hrg&e=2095200739&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/bed2dcda74004e4e9a61966d2848c027/index.m3u8?s=fr35AsNtXPmz7X7m62JVzg&e=2095435544&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -692,7 +692,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-18/18/92/189287956cb0eba525a18395d1174e48.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=M2CCcuj8tdEGGFOxcglu5Q&e=2095200740&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=dmV0lyXqDmdTxll3P3KFAg&e=2095435545&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -703,7 +703,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/f6/30/f630fe805701443570600a89a1170e2e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=mWFr-AiI-k_oMrOi9xyEaw&e=2095200740&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=Q8LzBbUjZTJl0z9s2wAHAw&e=2095435546&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -714,7 +714,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-07-21/78/c0/78c085c5a677fb251555aec33d0e15fc.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=xDKXYy_jfLFEwslDaYBdzw&e=2095200741&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=J4G77R_OOC8WSzy8hwKOdw&e=2095435546&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -725,7 +725,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-21/f8/f4/f8f450a2282ff719e336a0d4766343a4.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=6187xwE-BxSisab8eeLvYw&e=2095200742&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=i9GA0bub0ibmfjA1EGcfpw&e=2095435547&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -758,7 +758,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-04-05/ed/9d/ed9d7d729fd7ab69e3d1c48a49c3eb54.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=gLVw2_5o9nQqS71ZBA_OZA&e=2095200744&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=kSLTPlqi4o5u5UwwQdzCDw&e=2095435549&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -769,7 +769,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-12/9a/c5/9ac56bc4d78e1e0686ab531c51ee07ed.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=Vje9xy051IgXnKTy9qSHLQ&e=2095200745&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=No0HOf-2KdsP5B-aMTyDzQ&e=2095435550&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -780,7 +780,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7f/0c/7f0cfa64ff5fea6e1086012672331f9e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=6HgMc2WAyGTWfDQctk-xVg&e=2095200746&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=5G1BwvKOHYE_-W7u7snKkg&e=2095435551&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1022,7 +1022,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/8a/d9/8ad96371c04089c54516df2e62e8cce9.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=R8PL2u2FEsn6uObBXzX1fQ&e=2095200764&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=_gXrqoq1J942EfO2obTrcw&e=2095435566&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1033,7 +1033,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-03-04/44/95/44952f499efa53d15cc60f8b38fee018.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3c86a67da5919dde328f95c7da0f6a31/index.m3u8?s=om-Rn-pqyj1zdR9Mh-8GpA&e=2095200765&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3c86a67da5919dde328f95c7da0f6a31/index.m3u8?s=y--AoVgOLwnFPYn0pk0lJA&e=2095435568&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1044,7 +1044,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/5f/25/5f2509310f1e61b3e0ed1ccfbb2b5408.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=gi3W2E47JG2LQY2cTRQqow&e=2095200765&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=rLWy1kvIl3-rinWI5DgRHQ&e=2095435569&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1055,7 +1055,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/72/d8/72d8abe125c34333b85ab69349dc9ad5.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/952d5c34025490b062ef6620ecab6620/index.m3u8?s=EX2KmElAO3k5VciEbZlWuQ&e=2095200766&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/952d5c34025490b062ef6620ecab6620/index.m3u8?s=ZiIbfwvKGyLwtyjXQM6CWg&e=2095435570&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1066,7 +1066,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/fa/31/fa311e7f66372a1e399d05259a82b24f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=F39BNQlbcQgvY7bd7zDmfQ&e=2095200767&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=Al43xys0bATpg2oY8aubTA&e=2095435571&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1077,7 +1077,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/04/9c/049cd61894c67f9168dfafb8e9a8e7a9.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=FgUrnYztKxyV7L-lN4eMvg&e=2095200767&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=s4QKeknR3dGpvCKuorYnTw&e=2095435573&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1088,7 +1088,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-19/a6/a6/a6a686437113bd61d656193eea1d5d53.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/1f550a23c44ec7f287324b0b3e4f5a29/index.m3u8?s=OQgwVD6N1o6_jcillIqCGg&e=2095200768&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/1f550a23c44ec7f287324b0b3e4f5a29/index.m3u8?s=ppOIUwDrR-KUnfgsy2tM8g&e=2095435574&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1099,7 +1099,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-02-18/65/3d/653de6127fec6bb8006e1fdc3c303aea.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=OfR3-UMlIvqgGZRzD8FVWg&e=2095200769&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=DJ2be5gppU0vIy45QZcNjA&e=2095435575&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1110,7 +1110,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/a1/00/a100410b4001d3d8f6db1695943bb702.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=7wfAb8Hc8KhBmNjFbRkNzQ&e=2095200770&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=yNPqA8DdVDkajLYssHG7rQ&e=2095435575&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1132,7 +1132,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-04-02/c4/b1/c4b15210e7d604c9a62b5f9dc16ac528.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=cMFC28-W7nUt7l3qavHMzQ&e=2095200771&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=sYD1UGH0RoDn3ggegGYj3w&e=2095435577&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1143,7 +1143,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/38/5c/385ccd850d0053603ffc0b99d3d38c74.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=QfqABXDxfyYranHB_DsM5g&e=2095200772&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=Y-CHp8TjlpA_pg27nIqZZA&e=2095435578&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1154,7 +1154,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/fd/96/fd9659d674f43b2fe8db7dd110d62975.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=dRcsW_8TmSReJQUmEHclrQ&e=2095200773&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=xOljpWH1qgFHrg1QmpBKLw&e=2095435579&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1187,7 +1187,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2024-09-30/f2/32/f232a591ab71574812a434bd4eff7509.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=3_ve40k7TfJWhjTDFNA8UA&e=2095200776&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=-xpdEzjf8So8CeBESf4-8A&e=2095435581&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1198,7 +1198,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/50/92/5092801cdbcd84e8513017394a223638.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=K58ZfX5pO5RUZue7xFmkVw&e=2095200777&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=89lbdb6h12KobuAzDWCPBw&e=2095435581&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1242,7 +1242,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7b/63/7b633f718173ae4995f089750382a40d.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=YLjheyltmBdPBA8KWW46bQ&e=2095200780&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=cqL3dRKWyfwm6Fwf4faGxw&e=2095435584&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1253,7 +1253,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-10-30/bf/56/bf56554ad4dd37c16683d4490f437a1c.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=4zuZaiC16b9H2TmRUmfBtw&e=2095200781&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=kqiH1uX7ES73U7rVVIgvZQ&e=2095435586&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1286,7 +1286,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/16/92/16920b9a3ba36ed88436441ad9e90895.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=Ub8kxKad8m6jGbQ5iXmFsg&e=2095200783&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=WA41CU-P0tC03wxjwXWBJg&e=2095435589&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1297,7 +1297,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/16/92/16920b9a3ba36ed88436441ad9e90895.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/80b308e455f2aceb498e5dccd58ca050/index.m3u8?s=SF0RobBM7ipEq7bBtey3lQ&e=2095200784&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/80b308e455f2aceb498e5dccd58ca050/index.m3u8?s=jDJ_5-AUBO8FKNzMDZ3kbQ&e=2095435590&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1319,7 +1319,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-03-03/5d/fd/5dfd72f695d3562d42363a682c50038a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=DUbxqM6quW_XPG2dcyOv3Q&e=2095200786&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=-1NuIsK80uA1HhmDC2qltA&e=2095435592&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1396,7 +1396,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/9a/6d/9a6d0d19ededc859c3b118815e5809ce.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/fc2476d9dea912529d8b996f6d330202/index.m3u8?s=hq4_XZLr2XF9KsvTKQvnVw&e=2095200791&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/fc2476d9dea912529d8b996f6d330202/index.m3u8?s=zRMLcSInkUZd8SaD58b0TA&e=2095435598&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1418,7 +1418,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-01-08/08/70/087056ebba5ba7527ec97f4ba5ccf174.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=5r-T69Zy8IsKfd70J3ZURQ&e=2095200793&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=PvG6Qx9CwKRBsOCbVLsPtQ&e=2095435600&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1429,7 +1429,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/25/88/258893ee8d31edced979f766f06b1c53.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f785d738a845cc80658e887843a18ed9/index.m3u8?s=4y4Nhp-bouPUQ89bjKI8pQ&e=2095200794&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f785d738a845cc80658e887843a18ed9/index.m3u8?s=jjgroK82wxxnuF-WsMum1A&e=2095435600&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1440,7 +1440,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2024-11-22/31/1f/311f6353f8d5d040cb81fd8ceb291114.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=JjC2_kTaYg6gAGjJgF_jxw&e=2095200794&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=VvWYTyUqwm98xvLG33Vy4A&e=2095435601&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1451,7 +1451,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/73/5e/735e97d7e2de44d4d19c2d7e7ca7a66e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=si9jNAlcdYKXlkNmyQoufQ&e=2095200795&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=pK0XOT2GmkuZ-8rv3_-epQ&e=2095435602&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1462,7 +1462,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-10-23/5d/d9/5dd940a866c398a74f0c1a70c1eb4817.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=Q4KaI69FPW5BNVZYAgsGWA&e=2095200796&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=jDmfbAaLC7B2dzQGLfVq9Q&e=2095435603&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1473,7 +1473,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/31/98/3198c45aa9aa9d4248774d6fd462e854.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=JZdj81nbCJ8-MjSYxd85Ww&e=2095200797&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=1ir4Xes_50HSFIqaZF8_jA&e=2095435603&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1484,7 +1484,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-15/34/e1/34e1639bd740177b7c14943c1bc26a9d.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=0eJFOk85vlZMP_vCIOhuHg&e=2095200798&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=8AzIucRmsEDf31OA1ZNI7Q&e=2095435604&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1495,7 +1495,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-05-27/d6/45/d6454d97d90eba314a637c99ca37274b.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=wKdzDYg_0kfd6Anuemxyiw&e=2095200798&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=t9yEMsB06jm_64qRyDJJfQ&e=2095435605&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1506,7 +1506,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/02/fa/02fa06289f66b1fff39ab2c56769203d.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/6cf7ef6babbb4bb2e9b97961f831034c/index.m3u8?s=fRE7OmO8WPHkjm1ZZFSvxQ&e=2095200799&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/6cf7ef6babbb4bb2e9b97961f831034c/index.m3u8?s=aIQBUkv5_Z0fyTzKgKW4UA&e=2095435606&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1517,7 +1517,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-09-09/73/db/73dba392169cd02352a049d1060332fb.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=4d0nR19P5RMUaZjngRdS1w&e=2095200800&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=BXmSCVhUdbJ6m1RyPifA4A&e=2095435607&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1528,7 +1528,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-07-02/84/9d/849d75d3bc12374fb7982e6a72a7fa51.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=d3AW-aEkM-yPub4ZWujtKg&e=2095200801&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=c6Qe6km4fCecbtLJJEwwFQ&e=2095435607&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1539,7 +1539,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-11/1b/d4/1bd48dac384370cc412cd14e40af866f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=4njRafjIJ_fMYzuP7dj-TQ&e=2095200802&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=25jbDmwl4iQ5BCeyir2FbQ&e=2095435608&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1550,7 +1550,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-30/36/24/3624a2fec27863de073cac2ed693181e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=yeQ4s64VV0jAiLR-f1UeaQ&e=2095200802&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=S9g16SMJPmjH9JI4Th8CCQ&e=2095435609&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1561,7 +1561,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/83/d2/83d2906ba4297127d3009cb8aa39c2d0.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=NT1KUxKMYiQDreKIu1_qtg&e=2095200803&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=hZYhi2tK8Fzr9QllwA6z8A&e=2095435609&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1572,7 +1572,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-11-21/87/99/8799e1636f2ec6e3c4ec13e08499bcb2.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=S6Wa_EMyHMs9Ik9mpMYNUQ&e=2095200804&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=zD9ukMB-z0NoJ01hSCCcZA&e=2095435610&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1583,7 +1583,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-04-27/35/65/3565e83a76dafafc1ff2d981290511a1.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=lo4rYzgJsiFbjrqLTmDHHw&e=2095200805&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=c0FSXj-ooLbaKvRygrxX-w&e=2095435611&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1594,7 +1594,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-28/9f/de/9fde175e89da058f63b3f1d48f74aca7.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=pMNRYBX7McGgLW0vh3qhiw&e=2095200805&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=AFcXCkKPz6zV3CoqJem37w&e=2095435611&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1605,7 +1605,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-12/76/c1/76c1591faf082bb6a536d5cf36dfde25.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=j9b9Q0VNqITfWxarRPkq7Q&e=2095200806&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=T2L-vlRMSj6r5JT67FitaQ&e=2095435612&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1616,7 +1616,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-04-02/9f/6c/9f6ce6521ba7b5cc82aa668c5feb9544.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=D-V4tLkAss0ET6PR0OP8iA&e=2095200807&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=_adE9Leeayq17ji3hiB4mA&e=2095435613&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1627,7 +1627,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c2/f3/c2f3b025b6b81c32b24460d77c08c51d.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=iuwqmkloq-6g1WONE690hw&e=2095200808&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=zEZhQ_ewT3rEzaSWX3T7Eg&e=2095435614&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1638,7 +1638,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c3/a4/c3a4ad05703c7c982d567fb31ae348fd.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=8ONwS50Mu9XZQ79mKTN2nQ&e=2095200808&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=fMy-RelcKyq1fcygDlEdXg&e=2095435614&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1649,7 +1649,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ef/1e/ef1e6d84b7c04f92ed0ff02bd6668328.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=cKAmZ6EkV1XRNrW35ORZDg&e=2095200810&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=uJKs2ECGOWVBE8R33IlzCA&e=2095435615&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1660,7 +1660,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-01-19/5c/7a/5c7af6725cd62bb8cf13aa84b21fda1f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=tHwIMoB9aA0mAITksHGrFw&e=2095200811&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=PhlOrvs33vHmEp1-ql2hog&e=2095435616&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1671,7 +1671,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/28/6d/286dfc93161e142c224a76076ba70e36.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=yBIRnv1u8FaB7kVW8MoTuA&e=2095200811&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=kW3ViRQOvTouMAuiwNOiKQ&e=2095435617&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1682,7 +1682,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-06-21/e8/99/e8994b6a1f529ba8b1d6190d2b05d416.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ca9d955460e0ba17a5a4b3a9b99bb8d2/index.m3u8?s=5sq9NcMqjSUSqzMUcXWT8g&e=2095200812&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ca9d955460e0ba17a5a4b3a9b99bb8d2/index.m3u8?s=jLH1Kute5hwVwWAw2u9WLA&e=2095435618&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1693,7 +1693,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/0a/ce/0ace41698aaf61620c6092a451750ea6.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/2d65c260e4b73ef162aca5df132e5147/index.m3u8?s=CaNM8RNIrdeqWW6A4vUKjQ&e=2095200813&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/2d65c260e4b73ef162aca5df132e5147/index.m3u8?s=-D-8HpjDpEHjzHpnd-M6Vg&e=2095435619&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1704,7 +1704,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-17/d8/cd/d8cdd6a02260b3f2fca299970ba2812c.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c5a272dc23ad505667bc2b54f98a3241/index.m3u8?s=0VIKW9_zRXp7ljTgeVTrbQ&e=2095200814&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c5a272dc23ad505667bc2b54f98a3241/index.m3u8?s=0Ts1X8vEW3gQne3TfXni1w&e=2095435620&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1715,7 +1715,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-12/9a/c5/9ac56bc4d78e1e0686ab531c51ee07ed.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=Fa25gWKBNXRr8tzyFGObeA&e=2095200815&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=rpx5rD3EaYHi-LPdd0JBYQ&e=2095435620&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1726,7 +1726,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/96/00/96002d88d3220e0d20f6f15e07d48cf9.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=p-HbYCnq1Mw9y1zCNgh0Eg&e=2095200815&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=JMTFgOyo-NWcOj1dCSYYsQ&e=2095435621&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1737,7 +1737,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-03-26/2f/57/2f577de24b56acaedd9307b427bc596f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=7u74nhc-1n8F3M8ZgZkLlQ&e=2095200816&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=Fyo4j5aOFKAwOVCd4_e4Zg&e=2095435622&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1748,7 +1748,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/13/b3/13b3394393a5b77ebe72aa18505498ca.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/75d440a39a0aa9b71f55a71341bebe1e/index.m3u8?s=h6SL0v450JKpNOhdChU7NA&e=2095200817&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/75d440a39a0aa9b71f55a71341bebe1e/index.m3u8?s=zjBDxD2Ztqf-eYaBDtjCZA&e=2095435623&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1759,7 +1759,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ae/03/ae03068c634d160a5db1b1090ecb91ae.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=nkzcZeAYGHqpragsHr2QZA&e=2095200817&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=DOw-ceAGRVNYnXDBvi-jOg&e=2095435623&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1770,7 +1770,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-05-12/7e/4d/7e4d80a15d802b6fd83601ddcdda7803.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=Uhs65WfKPecQHi6ubpBEww&e=2095200818&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=h1TY_VimZB6KqUGc4WhVCw&e=2095435624&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1781,7 +1781,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/55/58/5558ca50dc1a89b6ee647f8d1fa7d0c4.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/f520a781e91c3aa90fec5790cebd3fdb/index.m3u8?s=KGUAFpi2fb4OeoeIt33NWg&e=2095200819&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/f520a781e91c3aa90fec5790cebd3fdb/index.m3u8?s=1fEG2W8-a8suwidWCQaMBg&e=2095435625&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1792,7 +1792,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-09-18/22/91/2291c03374f0d617f845b669d2db7b26.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b68e4526d60f0945b36853edee93aca8/index.m3u8?s=5cvHzhFsu4QqeJeq7Dt8LQ&e=2095200820&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b68e4526d60f0945b36853edee93aca8/index.m3u8?s=EvTqJrv8s1Kemr58QZNUbQ&e=2095435626&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1802,11 +1802,11 @@
       "title": "Международный канал Первого",
       "description": "",
       "category": "Прямые эфиры",
-      "avatar": "https://pic.rtbcdn.ru/user/2026-04-22/af/26/af26e7c65207955634450dfd5aebd9fb.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/d0df7ad80fdc9909f9630efbdd2653f5/index.m3u8?s=YxmtxjrHwWHJgTmjTZNgOA&e=2095200820&scheme=https",
+      "avatar": "",
+      "stream_url": null,
       "blocked": false,
       "blocked_reason": "",
-      "unavailable": false
+      "unavailable": true
     },
     {
       "id": "5fa486bf465c8735fff9f41b372610cc",
@@ -1814,7 +1814,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/09/bc/09bcceba88686a831e4a47ee0585d335.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=jaBPHcPEJrPwlIgI0FN5qA&e=2095200822&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=t4lnlL4hRRH--tEy3SBARg&e=2095435627&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1825,7 +1825,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c4/53/c453149b8774d33966cf7967c0647bfd.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=UpsSByTHXH7wSMLmzuY4fg&e=2095200822&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=VLhkyGaLOw0gPtR9JrEh5A&e=2095435628&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1869,7 +1869,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/37/3f/373f70315f6c630eb0661f0c3deba944.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=Du4qJr0IHyZDATJujAg6uw&e=2095200828&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=hbRXMwb9V0GJCNX366-qHg&e=2095435631&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1880,7 +1880,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2024-11-21/ec/a4/eca4cc7ed06ef1bd093060476b495234.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/e00423314d16d4696640a39963cc8be3/index.m3u8?s=vBXl-K3xs1H2j5QIoM3i_g&e=2095200830&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/e00423314d16d4696640a39963cc8be3/index.m3u8?s=gyWJ7LctIAUtA2X_Gl1ZXw&e=2095435631&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1891,7 +1891,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2024-11-21/ec/a4/eca4cc7ed06ef1bd093060476b495234.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/99e5a191615a398b5fd3c1d6020c07f1/index.m3u8?s=2_YIUiP37Jbs4fs-FoyG_Q&e=2095200831&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/99e5a191615a398b5fd3c1d6020c07f1/index.m3u8?s=jEtr2AcueWxWLqGd5Fp9jg&e=2095435632&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1902,7 +1902,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2b/d2/2bd2df59a255faac26fab55c22304730.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/cb2f1d99b88c9b4d38df05cd7fa0a6c2/index.m3u8?s=ZHajntAbIePz-KEdMcFyQA&e=2095200833&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/cb2f1d99b88c9b4d38df05cd7fa0a6c2/index.m3u8?s=lFB1Ku4_634oBxRjMIW29A&e=2095435633&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1913,7 +1913,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/746aa7922a210086f18daff094a5e63d/index.m3u8?s=gjcS6Fmo12sksz-f7q-hVQ&e=2095200834&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/746aa7922a210086f18daff094a5e63d/index.m3u8?s=6VCJ1X8ncusYJkKlUHgS5A&e=2095435634&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1924,7 +1924,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-09-02/7a/0f/7a0f29caa17230362b67f520f81a44a8.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=HViE1iyM_GcHDj3bZu48dA&e=2095200835&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=72WSPLJ2EXk903DsLMDpkg&e=2095435634&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1935,7 +1935,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-02-03/d1/3a/d13a5ebc5a2d8e903625ba1aa4220bd5.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=2xkixBejP3jWrFdXrFdsTA&e=2095200836&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=kNPKUg1l6bWvxsuioD7Kww&e=2095435635&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1946,7 +1946,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/a996e6508b2ff81cd523dae2d14f7bf6/index.m3u8?s=UqtOg1RMZxM3Om8YfCxTtg&e=2095200837&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/a996e6508b2ff81cd523dae2d14f7bf6/index.m3u8?s=nsBUpp_62VbOucCAZzSTUg&e=2095435636&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1957,7 +1957,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/32/90/32908a77491bc2271818b863f9587c3b.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=nAesamtm3ViFoMgZmisNuQ&e=2095200838&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=cjRMi_d1lVPV56Qq_5MbEg&e=2095435637&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1968,7 +1968,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-11-08/ff/07/ff07c16c89359dd3c1e43027d7876f08.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/da760ca73396be9f7bc1589dba81036b/index.m3u8?s=OjN4F1DRrZj3ZFJUTkfnxg&e=2095200839&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/da760ca73396be9f7bc1589dba81036b/index.m3u8?s=_VAXtpSf5VN66D1PpgpGhQ&e=2095435637&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1979,7 +1979,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/92e79cc0d122fb94647b79d4e7778773/index.m3u8?s=buFvd49rxvdBjQ3UXgS7lQ&e=2095200840&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/92e79cc0d122fb94647b79d4e7778773/index.m3u8?s=O8k1eF6864Yle0M8aHJ_pw&e=2095435638&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -1990,7 +1990,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/4f/c4/4fc482cae88d5573dfd798f6f278b27e.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/7748a2530116682fa185a156ce1d09a3/index.m3u8?s=T9NYTRfa74BdWf7XARPsmQ&e=2095200841&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/7748a2530116682fa185a156ce1d09a3/index.m3u8?s=Hx-P1JQI6PGGSCL8Gw1_yA&e=2095435639&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2001,7 +2001,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/86e2f45785378c866d212e7f5f5447b0/index.m3u8?s=vGaL5ppsUNNFYHTpdvOh5Q&e=2095200842&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/86e2f45785378c866d212e7f5f5447b0/index.m3u8?s=pk1GtGXQ8WsUZNndd6KPaQ&e=2095435640&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2012,7 +2012,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ca/d6/cad6a9227adfaf58fddf75ef36ef7e43.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ed40abd9d832e9f91ea0e0b0fde36e44/index.m3u8?s=QzYQfxI040lehGGvFmZ5hg&e=2095200843&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ed40abd9d832e9f91ea0e0b0fde36e44/index.m3u8?s=iXZ9l1jR0rzWzL9XgSrWbA&e=2095435641&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2023,7 +2023,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/2c5000420be8aa08a969a21614e2d33e/index.m3u8?s=TMp1tEXMU9ey2ZcCYmYy2A&e=2095200844&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/2c5000420be8aa08a969a21614e2d33e/index.m3u8?s=r-7vgZ1qZV889recUmuxqg&e=2095435641&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2034,7 +2034,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c6/08/c6089e30b02be9a5a66fd8a01f1f9810.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/a0e83fe5c23fc219886f7d7f084a8cb4/index.m3u8?s=VOGYDP3BsLXrDLFqltE3Lw&e=2095200845&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/a0e83fe5c23fc219886f7d7f084a8cb4/index.m3u8?s=sbXmlC7tmZftaV3rPdZHdA&e=2095435642&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2045,7 +2045,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/55/49/55493056d27b3a749bcabff6db31c996.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/b8079a6e1e184643d9a17c42469a1f30/index.m3u8?s=v5u3ed4EmGTUkDwNaUp9vA&e=2095200846&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/b8079a6e1e184643d9a17c42469a1f30/index.m3u8?s=W17doNWF9YAHJeNqXAGIaQ&e=2095435643&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2078,7 +2078,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-09-10/42/41/4241231c7b493c7f5e30cc7e90c01f03.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/047d8b76295c88df33da226a057f2492/index.m3u8?s=Xv_HSbzDKdHkgsn03MhgYA&e=2095200848&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/047d8b76295c88df33da226a057f2492/index.m3u8?s=g4tEEtrI1WI_Fv6Rp6IUSA&e=2095435645&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2089,7 +2089,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/c4/53/c453149b8774d33966cf7967c0647bfd.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=hiCYh6o5Ft0nRE3BZGlg7w&e=2095200849&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=tXki43_ytpjqZX9ht1WCXg&e=2095435646&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2100,7 +2100,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2025-04-28/33/47/33473a0cbc6c0d089d64539de9029b1f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=LWsXSmmYm-IdNrbvFHsH2w&e=2095200850&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=1P-4Ew40PY0KdUKH2_a_pw&e=2095435646&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2221,7 +2221,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7a/8e/7a8ebf04f384363ea92ab71e18c02020.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=PmFdhBvkdsMaZMYy3nXOVQ&e=2095200859&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=gs6EEe6LJ1HLJTnzIOpxtQ&e=2095435654&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2232,7 +2232,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7a/8e/7a8ebf04f384363ea92ab71e18c02020.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=GSW42qWNFTyXh9mz__nnow&e=2095200860&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=zPxoOV9n0mawvfj3KtKFkQ&e=2095435655&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2243,7 +2243,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7a/8e/7a8ebf04f384363ea92ab71e18c02020.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=ubsCGrjy20tYtNCZLANHYA&e=2095200860&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=RaiRPGNUV2lnYRUz5gKTNw&e=2095435656&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2254,7 +2254,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/7a/8e/7a8ebf04f384363ea92ab71e18c02020.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=FGodVUB7HzswLGFbONE6sA&e=2095200861&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=CH27iCadC8Bk1ZBgITeSgA&e=2095435657&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2298,7 +2298,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/5a/0a/5a0a80014f20a20ef9868fa3ab9eb751.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/bf296006751f4344e359b3b5dc70be25/index.m3u8?s=t0eqOiO5vXGsDFw8jNXlFQ&e=2095200864&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/bf296006751f4344e359b3b5dc70be25/index.m3u8?s=fwznsWJacIthcFFGoXOFcA&e=2095435660&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2320,7 +2320,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/1217bd14907ff59c5c64bcc4cbe1af41/index.m3u8?s=FdWC5O6YJ0qcQ0eZmj2OIA&e=2095200866&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/1217bd14907ff59c5c64bcc4cbe1af41/index.m3u8?s=uSzZRZoiuggcHjx7H4BuHw&e=2095435661&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2430,7 +2430,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/16/4d/164dbbbcf834b83f3e22841cf36c1670.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/42ed85b003d36b28cd2da077e7ab0ed4/index.m3u8?s=oYdorEyraxAygDPMrgyXuw&e=2095200873&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/42ed85b003d36b28cd2da077e7ab0ed4/index.m3u8?s=hoa38bmmp0GS4vKOxuRmnA&e=2095435670&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2452,7 +2452,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-10-06/22/56/22565d261e0faa28bf989fe30650bfda.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/58406cad9cc435f48a62209e076e8a9b/index.m3u8?s=WLT0_6BmauIjozke2utzfA&e=2095200875&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/58406cad9cc435f48a62209e076e8a9b/index.m3u8?s=LkAPZWyiMd7qURSvR-jwSw&e=2095435671&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2562,7 +2562,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-09-25/5a/a0/5aa0eed5d8dc6717a6f94eb372c292a6.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=CmgOSkCqBZgEWOtJIByvAg&e=2095200884&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=JiUMMAhkoxstNEaVw8q-LQ&e=2095435679&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2573,7 +2573,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2f/04/2f046b689fc30583fab453bab901183a.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/9cb1d5d561ecfa81ec7a98bc6999a6e0/index.m3u8?s=7Ns7SYP1_e5CVt8IqTnr4w&e=2095200885&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/9cb1d5d561ecfa81ec7a98bc6999a6e0/index.m3u8?s=eKuNt5l4u1gMHgznTLcpRQ&e=2095435679&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2595,7 +2595,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-10-26/6b/7f/6b7f910400a4d25451b82c5f3a3b865f.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/73a6a9716be23b7683fb61b94f52729f/index.m3u8?s=tGfWwfzWboMilibKNWtEmA&e=2095200887&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/73a6a9716be23b7683fb61b94f52729f/index.m3u8?s=UcbhZjyQnTXIc1RazXXiZA&e=2095435681&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2628,7 +2628,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/2026-11-07/98/68/9868f39e17507408d3ff8c330b5ce713.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=duaGv8n_PrjX40i-pEIEGA&e=2095200889&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=GbMzfSQvWrZVDLO_plO4lQ&e=2095435683&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
@@ -2716,7 +2716,7 @@
       "description": "",
       "category": "Прямые эфиры",
       "avatar": "https://pic.rtbcdn.ru/user/ca/e1/cae197b864a70fed6ff19371594b6e30.jpg",
-      "stream_url": "https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=U3vymX_-5PG-0N06pqvrsg&e=2095200896&scheme=https",
+      "stream_url": "https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=AzySa2opmTZMmfYyBS-wVA&e=2095435689&scheme=https",
       "blocked": false,
       "blocked_reason": "",
       "unavailable": false
