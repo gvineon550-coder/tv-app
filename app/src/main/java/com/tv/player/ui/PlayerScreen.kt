@@ -40,8 +40,10 @@ import androidx.media3.ui.PlayerView
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.tv.player.PlayerService
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlin.random.Random
 
 private const val VIDEO_USER_AGENT =
     "Mozilla/5.0 (Linux; Android 13; Android TV) " +
@@ -49,7 +51,8 @@ private const val VIDEO_USER_AGENT =
     "Chrome/120.0.0.0 Safari/537.36"
 
 private const val MAX_RETRIES = 3
-private const val RETRY_DELAY_MS = 3_000L
+private const val RETRY_BASE_DELAY_MS = 1_500L
+private const val RETRY_MAX_DELAY_MS = 6_000L
 
 @Composable
 fun PlayerScreen(
@@ -73,7 +76,10 @@ fun PlayerScreen(
             val scope = rememberCoroutineScope()
 
             var retryCount by remember(streamUrl) { mutableIntStateOf(0) }
-            val diagnostics = remember { mutableStateOf(PlayerDiagnostics(streamUrl = streamUrl)) }
+            var retryJob by remember(streamUrl) { mutableStateOf<Job?>(null) }
+            val diagnostics = remember(streamUrl) {
+                mutableStateOf(PlayerDiagnostics(streamUrl = streamUrl))
+            }
             var playStartTime by remember(streamUrl) { mutableLongStateOf(0L) }
             var audioCodecName by remember(streamUrl) { mutableStateOf("—") }
             var videoCodecName by remember(streamUrl) { mutableStateOf("—") }
@@ -131,12 +137,16 @@ fun PlayerScreen(
 
                 val observer = LifecycleEventObserver { _, event ->
                     when (event) {
-                        Lifecycle.Event.ON_PAUSE -> runCatching { player.pause() }
+                        Lifecycle.Event.ON_PAUSE -> {
+                            retryJob?.cancel()
+                            runCatching { player.pause() }
+                        }
                         Lifecycle.Event.ON_RESUME -> {
                             runCatching { player.play() }
                             runCatching { PlayerService.start(ctx) }
                         }
                         Lifecycle.Event.ON_STOP -> {
+                            retryJob?.cancel()
                             runCatching { player.pause() }
                             runCatching { PlayerService.stop(ctx) }
                         }
@@ -188,6 +198,7 @@ fun PlayerScreen(
                         onPlayingChanged(playing)
 
                         if (playbackState == Player.STATE_READY) {
+                            retryJob?.cancel()
                             retryCount = 0
                             val vFmt = player.videoFormat
                             val aFmt = player.audioFormat
@@ -216,6 +227,9 @@ fun PlayerScreen(
 
                     override fun onPlayerError(error: PlaybackException) {
                         val name = errorCodeName(error.errorCode)
+                        val isHttpBadStatus =
+                            error.errorCode == PlaybackException.ERROR_CODE_IO_BAD_HTTP_STATUS
+
                         diagnostics.value = diagnostics.value.copy(
                             errorCode = error.errorCode,
                             errorName = name,
@@ -224,14 +238,30 @@ fun PlayerScreen(
                             lastEvent = "error=$name"
                         )
 
+                        retryJob?.cancel()
+
+                        // При протухшем/запрещённом манифесте (403/404) быстрее запросить свежий URL
+                        if (isHttpBadStatus) {
+                            diagnostics.value = diagnostics.value.copy(
+                                lastEvent = "refresh_url ($name)"
+                            )
+                            onFatalError?.invoke()
+                            return
+                        }
+
                         if (retryCount < MAX_RETRIES) {
-                            retryCount++
+                            val attempt = retryCount + 1
+                            retryCount = attempt
+                            val backoff = (RETRY_BASE_DELAY_MS * (1L shl (attempt - 1)))
+                                .coerceAtMost(RETRY_MAX_DELAY_MS)
+                            val delayMs = backoff + Random.nextLong(0L, 400L)
+
                             diagnostics.value = diagnostics.value.copy(
                                 retryCount = retryCount,
-                                lastEvent = "retry #$retryCount"
+                                lastEvent = "retry #$attempt in ${delayMs}ms"
                             )
-                            scope.launch {
-                                delay(RETRY_DELAY_MS)
+                            retryJob = scope.launch {
+                                delay(delayMs)
                                 runCatching {
                                     player.prepare()
                                     player.playWhenReady = true
@@ -245,6 +275,7 @@ fun PlayerScreen(
                 player.addListener(listener)
 
                 onDispose {
+                    retryJob?.cancel()
                     lifecycleOwner.lifecycle.removeObserver(observer)
                     player.removeListener(listener)
                     onPlayingChanged(false)
