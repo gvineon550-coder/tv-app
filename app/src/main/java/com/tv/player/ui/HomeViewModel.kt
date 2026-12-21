@@ -12,6 +12,7 @@ import com.tv.player.util.LicenseResult
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -78,6 +79,7 @@ class HomeViewModel @Inject constructor(
     private val infoLoaded = mutableSetOf<String>()
     private var refreshAttempts = 0
     private var currentPinHash: String = ""
+    private var playJob: Job? = null
 
     init {
         viewModelScope.launch {
@@ -344,8 +346,6 @@ class HomeViewModel @Inject constructor(
             val ch = runCatching { repo.fetchChannels() }.getOrDefault(emptyList())
             val filtered = ch.filterNot { it.id in _state.value.blockedIds }
 
-            // Мерджим свежий JSON с кэшем:
-            // если в JSON аватар/описание пустые, а в кэше заполнены — берём из кэша.
             val currentById = _state.value.channels.associateBy { it.id }
             val merged = filtered.map { fresh ->
                 val cached = currentById[fresh.id]
@@ -401,8 +401,6 @@ class HomeViewModel @Inject constructor(
                             channels = _state.value.channels.map {
                                 if (it.id == id) it.copy(
                                     description = info.description.ifBlank { it.description },
-                                    // category НЕ обновляем — она из JSON, наша чистая.
-                                    // Из API приходит мусор ("Телепередачи" и т.п.).
                                     avatar = info.avatar.ifBlank { it.avatar }
                                 ) else it
                             }
@@ -532,7 +530,8 @@ class HomeViewModel @Inject constructor(
 
     private fun playInternal(channel: Channel) {
         registerActivity()
-        viewModelScope.launch {
+        playJob?.cancel()
+        playJob = viewModelScope.launch {
             _state.value = _state.value.copy(
                 currentId = channel.id,
                 currentTitle = channel.title,
@@ -546,6 +545,8 @@ class HomeViewModel @Inject constructor(
             val snap = prefs.snapshot()
             val info = runCatching { repo.fetchStream(channel.id, snap.maxHeight) }
                 .getOrDefault(ChannelInfo(ok = false))
+
+            if (_state.value.currentId != channel.id) return@launch
 
             if (info.blocked) {
                 hideBlocked(channel.id, info.reason)
