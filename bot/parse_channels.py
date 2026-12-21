@@ -12,7 +12,7 @@
 4. Публикует в ветку gh-pages
 
 Особенности:
-- Умный retry: 404/403 не повторяет, 5xx/timeout повторяет
+- Умный retry: 404/403 не повторяет, 429 (с учётом Retry-After)/5xx/timeout повторяет с jitter
 - Не фильтрует каналы с 404 (гео-блок GitHub) — оставляет для fallback в приложении
 - Фильтрует только явно заблокированные (blocking_rule/player_stub)
 
@@ -20,8 +20,9 @@
 """
 
 import json
-import time
+import random
 import sys
+import time
 from datetime import datetime, timezone
 
 try:
@@ -54,31 +55,61 @@ CATEGORY_RENAMES = {
 MAX_RETRIES = 3
 CHANNEL_DELAY = 0.15
 RETRY_DELAY_BASE = 0.5
+RETRY_MAX_DELAY = 10.0
 
 # Постоянные коды — не retry
 PERMANENT_ERRORS = {400, 401, 403, 404, 410, 422}
 
 # Счётчики для статистики
-STATS = {"ok": 0, "404": 0, "403": 0, "5xx": 0, "timeout": 0, "other": 0}
+STATS = {"ok": 0, "404": 0, "403": 0, "429": 0, "5xx": 0, "timeout": 0, "other": 0}
 
 
 # ---------- HTTP ----------
 
-def http_get(url, params=None, timeout=15):
+def _retry_after_seconds(response):
+    if response is None:
+        return None
+    header = response.headers.get("Retry-After")
+    if not header:
+        return None
+    try:
+        val = float(header.strip())
+        if val >= 0:
+            return min(val, RETRY_MAX_DELAY)
+    except ValueError:
+        pass
+    return None
+
+
+def http_get(session, url, params=None, timeout=15):
     """
     Умный retry:
     - 404/403/400 и т.п. → сразу raise (постоянные ошибки)
-    - 5xx / timeout / network → retry до MAX_RETRIES
+    - 429 / 5xx / timeout / network → retry до MAX_RETRIES с backoff + jitter
     """
     last_ex = None
     for attempt in range(MAX_RETRIES):
         try:
-            r = requests.get(url, params=params, headers=HEADERS, timeout=timeout)
+            r = session.get(url, params=params, headers=HEADERS, timeout=timeout)
             if r.status_code in PERMANENT_ERRORS:
                 raise requests.HTTPError(
                     f"{r.status_code} {r.reason}",
                     response=r
                 )
+            if r.status_code == 429:
+                last_ex = requests.HTTPError(
+                    f"{r.status_code} {r.reason}",
+                    response=r
+                )
+                if attempt < MAX_RETRIES - 1:
+                    ra = _retry_after_seconds(r)
+                    delay = ra if ra is not None else min(
+                        RETRY_DELAY_BASE * (2 ** attempt) + random.uniform(0.1, 0.5),
+                        RETRY_MAX_DELAY,
+                    )
+                    time.sleep(delay)
+                    continue
+                raise last_ex
             r.raise_for_status()
             return r
         except requests.HTTPError as e:
@@ -87,11 +118,19 @@ def http_get(url, params=None, timeout=15):
                 raise
             last_ex = e
             if attempt < MAX_RETRIES - 1:
-                time.sleep(RETRY_DELAY_BASE * (attempt + 1))
+                delay = min(
+                    RETRY_DELAY_BASE * (2 ** attempt) + random.uniform(0.05, 0.3),
+                    RETRY_MAX_DELAY,
+                )
+                time.sleep(delay)
         except (requests.Timeout, requests.ConnectionError) as e:
             last_ex = e
             if attempt < MAX_RETRIES - 1:
-                time.sleep(RETRY_DELAY_BASE * (attempt + 1))
+                delay = min(
+                    RETRY_DELAY_BASE * (2 ** attempt) + random.uniform(0.05, 0.3),
+                    RETRY_MAX_DELAY,
+                )
+                time.sleep(delay)
         except Exception as e:
             last_ex = e
             break
@@ -134,7 +173,7 @@ def description_text(value):
 
 # ---------- Парсинг каналов ----------
 
-def fetch_channels():
+def fetch_channels(session):
     url = f"{BASE}/api/feeds/autowidget/2"
     params = {
         "client": "wdp",
@@ -142,7 +181,7 @@ def fetch_channels():
         "show_user_hidden_videos": "true",
         "origin__type": "rst,rspa",
     }
-    r = http_get(url, params=params)
+    r = http_get(session, url, params=params)
     return r.json()
 
 
@@ -234,10 +273,10 @@ def blocked_reason(resp):
 
 # ---------- play/options ----------
 
-def enrich_channel(ch):
+def enrich_channel(session, ch):
     try:
         url = f"{BASE}/api/play/options/{ch['id']}/"
-        r = http_get(url)
+        r = http_get(session, url)
         resp = r.json()
         STATS["ok"] += 1
     except requests.HTTPError as e:
@@ -248,6 +287,8 @@ def enrich_channel(ch):
         elif status == 403:
             STATS["403"] += 1
             ch["unavailable"] = True
+        elif status == 429:
+            STATS["429"] += 1
         elif 500 <= status < 600:
             STATS["5xx"] += 1
         else:
@@ -286,11 +327,14 @@ def main():
     print(f"Started: {datetime.now(timezone.utc).isoformat()}")
     print("=" * 60)
 
+    session = requests.Session()
+
     print("\n→ Fetching channel list...")
     try:
-        data = fetch_channels()
+        data = fetch_channels(session)
     except Exception as e:
         print(f"FATAL: cannot fetch channels: {e}")
+        session.close()
         sys.exit(1)
 
     channels = parse_channels(data)
@@ -299,17 +343,23 @@ def main():
 
     if not channels:
         print("FATAL: no channels parsed")
+        session.close()
         sys.exit(1)
 
     t_start = time.time()
-    for i, ch in enumerate(channels, 1):
-        enrich_channel(ch)
-        if i % 20 == 0 or i == len(channels):
-            elapsed = time.time() - t_start
-            eta = (elapsed / i) * (len(channels) - i)
-            print(f"[{i}/{len(channels)}] elapsed={int(elapsed)}s eta={int(eta)}s "
-                  f"| 404={STATS['404']} ok={STATS['ok']}")
-        time.sleep(CHANNEL_DELAY)
+    try:
+        for i, ch in enumerate(channels, 1):
+            enrich_channel(session, ch)
+            if i % 20 == 0 or i == len(channels):
+                elapsed = time.time() - t_start
+                eta = (elapsed / i) * (len(channels) - i)
+                print(
+                    f"[{i}/{len(channels)}] elapsed={int(elapsed)}s eta={int(eta)}s "
+                    f"| 404={STATS['404']} 429={STATS['429']} ok={STATS['ok']}"
+                )
+            time.sleep(CHANNEL_DELAY)
+    finally:
+        session.close()
 
     blocked_count = sum(1 for c in channels if c.get("blocked"))
     with_url_count = sum(1 for c in channels if c.get("stream_url"))
@@ -330,13 +380,11 @@ def main():
     print(f"  ok      = {STATS['ok']}")
     print(f"  404     = {STATS['404']}")
     print(f"  403     = {STATS['403']}")
+    print(f"  429     = {STATS['429']}")
     print(f"  5xx     = {STATS['5xx']}")
     print(f"  timeout = {STATS['timeout']}")
     print(f"  other   = {STATS['other']}")
 
-    # Оставляем ВСЕ каналы, кроме явно blocked (blocking_rule/player_stub).
-    # 404 от GitHub IP — это гео-блок федеральных каналов для США.
-    # Твой RU IP получит URL через fallback в приложении.
     final_channels = [
         c for c in channels
         if not c.get("blocked")
