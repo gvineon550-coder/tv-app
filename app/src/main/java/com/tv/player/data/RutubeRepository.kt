@@ -2,14 +2,19 @@ package com.tv.player.data
 
 import com.google.gson.annotations.SerializedName
 import com.tv.player.util.ProxyUtil
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
+import okhttp3.OkHttpClient
 import okhttp3.Request
+import retrofit2.HttpException
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
+import java.io.IOException
 import javax.inject.Inject
 import javax.inject.Singleton
+import kotlin.random.Random
 
 // ---------- DTO для JSON с GitHub Pages ----------
 
@@ -30,6 +35,8 @@ data class JsonChannel(
     @SerializedName("blocked_reason") val blockedReason: String? = null
 )
 
+private class HttpStatusException(val code: Int, message: String) : IOException(message)
+
 @Singleton
 class RutubeRepository @Inject constructor(
     private val prefs: Prefs
@@ -38,6 +45,10 @@ class RutubeRepository @Inject constructor(
 
     private var cachedApiProxy: String? = null
     private var api: ApiService = buildApi(null)
+
+    private var cachedStreamProxy: String? = null
+    private var streamClient: OkHttpClient = ProxyUtil.buildClient(null)
+    private val rawClient: OkHttpClient = ProxyUtil.buildClient(null)
 
     // ---------- Кеш JSON в памяти ----------
     @Volatile private var jsonSourceUrl: String? = null
@@ -70,26 +81,45 @@ class RutubeRepository @Inject constructor(
         return api
     }
 
+    private suspend fun streamClient(): OkHttpClient {
+        val snap = prefs.snapshot()
+        val wanted = if (snap.streamProxyEnabled)
+            ProxyUtil.normalize(snap.streamProxy) else null
+        if (wanted != cachedStreamProxy) {
+            cachedStreamProxy = wanted
+            streamClient = ProxyUtil.buildClient(wanted)
+        }
+        return streamClient
+    }
+
+    private fun isRetryable(e: Throwable): Boolean = when (e) {
+        is CancellationException -> false
+        is HttpStatusException -> e.code == 429 || e.code >= 500
+        is HttpException -> e.code() == 429 || e.code() >= 500
+        is IOException -> true
+        else -> false
+    }
+
     private suspend fun <T> retry(
         attempts: Int = 3,
         initialDelayMs: Long = 400L,
+        maxDelayMs: Long = 4_000L,
         block: suspend () -> T
     ): T? {
-        var lastEx: Exception? = null
         var delayMs = initialDelayMs
         repeat(attempts) { i ->
             try {
                 return block()
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
-                lastEx = e
-                if (i < attempts - 1) {
-                    delay(delayMs)
-                    delayMs *= 2
+                if (!isRetryable(e) || i >= attempts - 1) {
+                    return null
                 }
+                val jitter = Random.nextLong(0L, 250L)
+                delay((delayMs + jitter).coerceAtMost(maxDelayMs))
+                delayMs = (delayMs * 2).coerceAtMost(maxDelayMs)
             }
-        }
-        if (lastEx != null) {
-            // не пробрасываем
         }
         return null
     }
@@ -108,12 +138,16 @@ class RutubeRepository @Inject constructor(
         }
 
         val body = retry {
-            val client = ProxyUtil.buildClient(null)
             val req = Request.Builder()
                 .url(url)
                 .header("Accept", "application/json")
                 .build()
-            client.newCall(req).execute().body?.string().orEmpty()
+            rawClient.newCall(req).execute().use { response ->
+                if (!response.isSuccessful) {
+                    throw HttpStatusException(response.code, "HTTP ${response.code}")
+                }
+                response.body?.string().orEmpty()
+            }
         } ?: return@withContext false
 
         if (body.isEmpty()) return@withContext false
@@ -244,7 +278,6 @@ class RutubeRepository @Inject constructor(
             val jsonAvatar = jsonAvatars[id] ?: ""
             val jsonDesc = jsonDescriptions[id] ?: ""
             val jsonCat = jsonCategories[id] ?: ""
-            // Если в JSON всё есть — отдаём быстро, без API
             if (jsonAvatar.isNotBlank() && jsonDesc.isNotBlank()) {
                 return@withContext ChannelInfo(
                     ok = true,
@@ -254,10 +287,8 @@ class RutubeRepository @Inject constructor(
                     avatar = jsonAvatar
                 )
             }
-            // Иначе — fallthrough в API (за аватаром или описанием)
         }
 
-        // Fallback — API
         val resp = retry { api().getPlayOptions(id) }
             ?: return@withContext ChannelInfo(ok = false)
         val blocked = isBlocked(resp)
@@ -292,10 +323,8 @@ class RutubeRepository @Inject constructor(
                     avatar = jsonAvatars[id] ?: ""
                 )
             }
-            // URL нет — пробуем API fallback
         }
 
-        // Fallback — API
         val resp = retry { api().getPlayOptions(id) }
             ?: return@withContext ChannelInfo(ok = false)
         val blocked = isBlocked(resp)
@@ -320,12 +349,17 @@ class RutubeRepository @Inject constructor(
     }
 
     private suspend fun resolveStream(hlsUrl: String, maxHeight: Int): String? {
+        val client = streamClient()
         val body = retry {
-            val client = ProxyUtil.buildClient(cachedApiProxy)
             val req = Request.Builder().url(hlsUrl)
                 .header("User-Agent", "Mozilla/5.0 (Linux; Android TV)")
                 .build()
-            client.newCall(req).execute().body?.string().orEmpty()
+            client.newCall(req).execute().use { response ->
+                if (!response.isSuccessful) {
+                    throw HttpStatusException(response.code, "HTTP ${response.code}")
+                }
+                response.body?.string().orEmpty()
+            }
         } ?: return null
 
         if (body.isEmpty()) return null
